@@ -1,0 +1,12 @@
+{
+  "name": "date-ft-alg",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["date-time", "javascript", "format", "date", "time", "algorithm", "date-time-algorithm", "date-time-formatter", "date-time-formater", "date-time-formatter-algorithm", "date-time-formater-algorithm", "date-time-algorithm-formatter", "date-time-algorithm-formater", "date-time-algorithm-formatter-algorithm", "date-time-algorithm-formater-algorithm"],
+  "author": "Abdulaziz Olinga Saidi",
+  "license": "ISC",
+  "description": "Javascript package to formart date and time"
+}
